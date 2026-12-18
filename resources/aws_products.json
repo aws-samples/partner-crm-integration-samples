@@ -264,10 +264,16 @@
     "Description": "Addresses the full lifecycle of a code vulnerability at machine speed: from discovery through actions. It reasons over your environment, confirms what is real, and drives toward resolution. It is model agnostic, using multiple frontier models where each performs best, and is built to incorporate the latest and most capable models as they emerge."
   },
   {
-    "Identifier": "AWSContinuumforPenTesting",
-    "Name": "AWS Continuum for Pen Testing",
+    "Identifier": "AWSContinuumforpenetrationtesting",
+    "Name": "AWS Continuum for penetration testing",
     "Family": "Security, Identity & Compliance",
     "Description": "Proactively secure your applications throughout the development lifecycle with a frontier agent"
+  },
+  {
+    "Identifier": "AWSContinuumforsoftwaresupplychain",
+    "Name": "AWS Continuum for software supply chain",
+    "Family": "Security, Identity & Compliance",
+    "Description": "AWS Continuum for Software Supply Chain blocks malicious packages from builds and supplies hardened container images and libraries."
   },
   {
     "Identifier": "AWSControlTower",
@@ -520,6 +526,12 @@
     "Name": "AWS HealthImaging",
     "Family": "Machine Learning",
     "Description": "Store, access, and analyze medical images in the cloud at petabyte scale"
+  },
+  {
+    "Identifier": "AWSHealthOmics",
+    "Name": "AWS HealthOmics",
+    "Family": "AI/ML",
+    "Description": "Transform genomic, transcriptomic, and other omics data into insights"
   },
   {
     "Identifier": "AWSHealthScribe",
@@ -1296,6 +1308,12 @@
     "Description": "Amazon Bedrock models provided by DeepSeek"
   },
   {
+    "Identifier": "AmazonBedrockGateway",
+    "Name": "Amazon Bedrock Gateway",
+    "Family": "AI/ML",
+    "Description": "Amazon Bedrock Gateway gives you one place to govern AI inference across your organization, for models in Amazon Bedrock and supported external providers. Connect the identity provider you already use, and every request is tied to who made it. Choose which users, teams, or applications can use which models. Give every user and group a dollar budget that's enforced before a request reaches a model. AWS manages the gateway's infrastructure, scaling, and availability for you."
+  },
+  {
     "Identifier": "AmazonBedrockGoogleModels",
     "Name": "Amazon Bedrock - Google Models",
     "Family": "AI/ML",
@@ -1942,6 +1960,12 @@
     "Name": "Amazon EC2 P6e-GB300",
     "Family": "Compute",
     "Description": "NVIDIA GB300-based GPU platform in EC2 for AI/ML training and inference"
+  },
+  {
+    "Identifier": "AmazonEC2P7nVeraRubinUltraServers",
+    "Name": "Amazon EC2 P7n-VeraRubin UltraServers",
+    "Family": "Compute",
+    "Description": "EC2 UltraServers with 72 NVIDIA Rubin GPUs and EFA networking to scale AI training across UltraClusters."
   },
   {
     "Identifier": "AmazonEC2RHEL",
@@ -3070,6 +3094,12 @@
     "Name": "SAP on AWS \u2013 LOB",
     "Family": "Compute",
     "Description": "SAP structures its enterprise software portfolio around specific Lines of Business (LOB) Applications to address key functional areas within an organization.\r\nProduct Category: Compute"
+  },
+  {
+    "Identifier": "SSEconnect",
+    "Name": "SSE connect",
+    "Family": "Networking & Content Delivery",
+    "Description": "Integrate SSE services from your preferred provider with your AWS network for secure workforce access to applications."
   },
   {
     "Identifier": "SecurityHubExtended",
